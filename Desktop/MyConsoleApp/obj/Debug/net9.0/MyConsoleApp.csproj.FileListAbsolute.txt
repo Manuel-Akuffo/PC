@@ -12,3 +12,4 @@ C:\Users\PC\Desktop\MyConsoleApp\obj\Debug\net9.0\refint\MyConsoleApp.dll
 C:\Users\PC\Desktop\MyConsoleApp\obj\Debug\net9.0\MyConsoleApp.pdb
 C:\Users\PC\Desktop\MyConsoleApp\obj\Debug\net9.0\MyConsoleApp.genruntimeconfig.cache
 C:\Users\PC\Desktop\MyConsoleApp\obj\Debug\net9.0\ref\MyConsoleApp.dll
+C:\Users\PC\Desktop\MyConsoleApp\obj\Debug\net9.0\MyConsoleApp.sourcelink.json
